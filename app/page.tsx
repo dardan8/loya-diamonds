@@ -1,4 +1,4 @@
-// import Image from "next/image";
+import { Button } from "@/components/ui/button";
 
 export default function Home() {
   return (
@@ -14,6 +14,9 @@ export default function Home() {
         /> */}
         <h1>LOYA</h1>
         <h1>Welcome to LOYA Diamonds</h1>
+        <Button variant='outline' href='/sign-up'>
+          Sign Up
+        </Button>
       </main>
     </div>
   );
