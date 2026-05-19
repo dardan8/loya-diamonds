@@ -22,7 +22,7 @@ export function AuthDemoPage({
         <div className='mx-auto flex w-full max-w-5xl items-center justify-between px-6 py-5'>
           <div>
             <p className='text-[11px] uppercase tracking-[0.25em] text-slate-400'>
-              Supabase Auth Demo
+              Supabase Auth
             </p>
             <h1 className='text-2xl font-semibold text-white'>{title}</h1>
           </div>

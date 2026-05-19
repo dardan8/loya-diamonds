@@ -79,7 +79,7 @@ export default function EmailPassword({ user }: EmailPasswordDemoProps) {
       {!currentUser && (
         <>
           <form
-            className='relative overflow-hidden rounded-[32px] border border-emerald-500/30 bg-gradient-to-br from-[#05130d] via-[#04100c] to-[#0c2a21] p-8 text-slate-100 shadow-[0_35px_90px_rgba(2,6,23,0.65)]'
+            className='relative overflow-hidden rounded-[32px] border border-[#deb2a6]/30 bg-gradient-to-br from-[#313533] via-[#04100c] to-[#deb2a6] p-8 text-slate-100 shadow-[0_35px_90px_rgba(2,6,23,0.65)]'
             onSubmit={handleSubmit}
           >
             <div
@@ -90,13 +90,13 @@ export default function EmailPassword({ user }: EmailPasswordDemoProps) {
               className='pointer-events-none absolute -bottom-10 right-2 -z-10 h-28 w-40 rounded-full bg-[linear-gradient(140deg,_rgba(45,212,191,0.32),_rgba(59,130,246,0.12))] blur-xl'
               aria-hidden='true'
             />
-            <div className='absolute inset-x-8 top-6 flex items-center justify-between text-[11px] font-semibold uppercase tracking-[0.3em] text-emerald-300/80'>
+            <div className='absolute inset-x-8 top-6 flex items-center justify-between text-[11px] font-semibold uppercase tracking-[0.3em] text-[#deb2a6]'>
               <span>Primary</span>
               <span>Flow</span>
             </div>
             <div className='mt-8 flex flex-wrap items-center justify-between gap-4'>
               <div>
-                <p className='text-xs uppercase tracking-[0.2em] text-emerald-200/70'>
+                <p className='text-xs uppercase tracking-[0.2em] text-[#deb2a6]'>
                   Credentials
                 </p>
                 <h3 className='text-xl font-semibold text-white'>
@@ -112,7 +112,7 @@ export default function EmailPassword({ user }: EmailPasswordDemoProps) {
                     onClick={() => setMode(option)}
                     className={`rounded-full px-4 py-1 transition ${
                       mode === option
-                        ? "bg-emerald-500/30 text-white shadow shadow-emerald-500/20"
+                        ? "bg-[#deb2a6] text-white shadow shadow-[#deb2a6]/20"
                         : "text-slate-400"
                     }`}
                   >
@@ -129,7 +129,7 @@ export default function EmailPassword({ user }: EmailPasswordDemoProps) {
                   value={email}
                   onChange={(event) => setEmail(event.target.value)}
                   required
-                  className='mt-2 w-full rounded-2xl border border-white/10 bg-[#0b1b18] px-3 py-2.5 text-base text-white placeholder-slate-500 shadow-inner shadow-black/30 focus:border-emerald-400 focus:outline-none focus:ring-2 focus:ring-emerald-400/30'
+                  className='mt-2 w-full rounded-2xl border border-white/10 bg-[#0b1b18] px-3 py-2.5 text-base text-white placeholder-slate-500 shadow-inner shadow-black/30 focus:border-[#deb2a6] focus:outline-none focus:ring-2 focus:ring-[#deb2a6]/30'
                   placeholder='you@email.com'
                 />
               </label>
@@ -141,14 +141,14 @@ export default function EmailPassword({ user }: EmailPasswordDemoProps) {
                   onChange={(event) => setPassword(event.target.value)}
                   required
                   minLength={6}
-                  className='mt-2 w-full rounded-2xl border border-white/10 bg-[#0b1b18] px-3 py-2.5 text-base text-white placeholder-slate-500 shadow-inner shadow-black/30 focus:border-emerald-400 focus:outline-none focus:ring-2 focus:ring-emerald-400/30'
+                  className='mt-2 w-full rounded-2xl border border-white/10 bg-[#0b1b18] px-3 py-2.5 text-base text-white placeholder-slate-500 shadow-inner shadow-black/30 focus:border-[#deb2a6] focus:outline-none focus:ring-2 focus:ring-[#deb2a6]/30'
                   placeholder='At least 6 characters'
                 />
               </label>
             </div>
             <button
               type='submit'
-              className='mt-6 inline-flex w-full items-center justify-center rounded-full bg-emerald-500 px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-emerald-900/30 transition hover:bg-emerald-400 disabled:cursor-not-allowed disabled:bg-emerald-600/40'
+              className='mt-6 inline-flex w-full items-center justify-center rounded-full bg-[#deb2a6] px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-[#deb2a6]/30 transition hover:bg-[#deb2a6]/80 disabled:cursor-not-allowed disabled:bg-[#deb2a6]/40'
             >
               {mode === "signup" ? "Create account" : "Sign in"}
             </button>

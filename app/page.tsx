@@ -14,7 +14,7 @@ export default function Home() {
         /> */}
         <h1>LOYA</h1>
         <h1>Welcome to LOYA Diamonds</h1>
-        <Button variant='outline' href='/sign-up'>
+        <Button variant='outline' href='/email-password'>
           Sign Up
         </Button>
       </main>
