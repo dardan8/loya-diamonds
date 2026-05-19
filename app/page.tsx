@@ -14,9 +14,12 @@ export default function Home() {
         /> */}
         <h1>LOYA</h1>
         <h1>Welcome to LOYA Diamonds</h1>
-        <Button variant='outline' href='/email-password'>
+        <a
+          className='inline-flex items-center justify-center rounded-full border border-[#deb2a6] px-4 py-2.5 text-sm font-semibold text-[#deb2a6] shadow-lg shadow-[#deb2a6]/30 transition hover:bg-[#deb2a6]/10'
+          href='/email-password'
+        >
           Sign Up
-        </Button>
+        </a>
       </main>
     </div>
   );
